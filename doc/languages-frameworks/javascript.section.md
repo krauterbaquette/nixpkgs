@@ -658,3 +658,7 @@ There are some [problems with npm v7](https://github.com/tweag/npmlock2nix/issue
 #### Pitfalls {#javascript-nix-npm-buildpackage-pitfalls}
 
 There are some [problems with npm v7](https://github.com/serokell/nix-npm-buildpackage/issues/33).
+
+### bun2nix {#javascript-bun2nix}
+
+[bun2nix](https://github.com/nix-community/bun2nix) allows to build bun-based packages and programs.

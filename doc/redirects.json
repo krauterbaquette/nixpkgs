@@ -197,6 +197,9 @@
   "installfonts-installfont-exampleusage": [
     "index.html#installfonts-installfont-exampleusage"
   ],
+  "javascript-bun2nix": [
+    "index.html#javascript-bun2nix"
+  ],
   "julec-hook": [
     "index.html#julec-hook"
   ],
