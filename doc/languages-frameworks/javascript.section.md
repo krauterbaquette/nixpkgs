@@ -639,7 +639,7 @@ stdenv.mkDerivation (finalAttrs: {
 ## Outside Nixpkgs {#javascript-outside-nixpkgs}
 
 There are some other tools available, which are written in the Nix language.
-These can't be used inside Nixpkgs because they require [Import From Derivation](#ssec-import-from-derivation), which is not allowed in Nixpkgs.
+These can't be used inside Nixpkgs because they require [Import From Derivation](https://nixos.org/manual/nix/unstable/language/import-from-derivation), which is not allowed in Nixpkgs.
 
 If you are packaging something outside Nixpkgs, consider the following:
 
